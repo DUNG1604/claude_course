@@ -13,7 +13,7 @@ Khóa là "input", lab trong `labs/` là "output" — học xong mỗi khóa ph�
 | # | Khóa | Giai đoạn | Cần gì |
 |---|---|---|---|
 | 1 | [x] Claude Code 101 (xong 2026-10-06) | 1 | Subscription |
-| 2 | [ ] Claude Code in Action | 1 | Subscription |
+| 2 | [x] Claude Code in Action (xong 2026-12-03, quiz 7/8) | 1 | Subscription |
 | 3 | [ ] Introduction to agent skills | 1 | Subscription |
 | 4 | [ ] Introduction to subagents | 1 | Subscription |
 | 5 | [ ] AI Fluency for Builders *(học nhanh, lấy tư duy)* | 2 | — |

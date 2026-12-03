@@ -77,7 +77,7 @@ và shell **không** có biến `ANTHROPIC_API_KEY` (nếu có, `claude -p` dùn
 Cả 4 bài chạy bằng **subscription**, không cần API credits, không cần `gh`. Điều kiện như Module 3: `/status` báo
 login claude.ai, shell **không** có `ANTHROPIC_API_KEY`, không dùng `--bare`.
 
-- [ ] **Đọc bằng chứng phiên `-p` (§4.3):** chạy
+- [x] **Đọc bằng chứng phiên `-p` (§4.3):** *(xong 2026-12-03, xem [notes/doc-bang-chung-phien-p.md](../../memory/notes/doc-bang-chung-phien-p.md))* chạy
       `claude -p "chạy check_lengths.py và báo kết quả" --output-format json --allowedTools "Bash(.venv/Scripts/python *)"`,
       ghi lại `session_id`. Rồi `claude -p --resume <session_id> "liệt kê chính xác lệnh đã chạy, exit code, trích nguyên văn output"`.
       Cuối cùng mở file `.jsonl` của phiên trong `%USERPROFILE%\.claude\projects\` và tìm tool call Bash.
@@ -99,8 +99,8 @@ login claude.ai, shell **không** có `ANTHROPIC_API_KEY`, không dùng `--bare`
       biến `kiem-tra-memory` thành plugin không (gợi ý: nó gắn chặt với repo này).
 
 ## Module 5 — Assessment
-- [ ] Quiz khóa trên Skilljar.
-- [ ] `/save-progress` rồi push.
+- [x] Quiz khóa trên Skilljar. *(2026-12-03: 7/8 = 88%)*
+- [x] `/save-progress` rồi push.
 
 ---
 
