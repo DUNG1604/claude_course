@@ -14,9 +14,9 @@ Khóa là "input", lab trong `labs/` là "output" — học xong mỗi khóa ph�
 |---|---|---|---|
 | 1 | [x] Claude Code 101 (xong 2026-10-06) | 1 | Subscription |
 | 2 | [x] Claude Code in Action (xong 2026-12-03, quiz 7/8) | 1 | Subscription |
-| 3 | [ ] Introduction to agent skills | 1 | Subscription |
-| 4 | [ ] Introduction to subagents | 1 | Subscription |
-| 5 | [ ] AI Fluency for Builders *(học nhanh, lấy tư duy)* | 2 | — |
+| 3 | [x] Introduction to agent skills (bản cô đọng, xong 2026-12-04) | 1 | Subscription |
+| 4 | [x] Introduction to subagents (bản cô đọng, xong 2026-12-04) | 1 | Subscription |
+| 5 | [x] AI Fluency for Builders *(học nhanh, lấy tư duy; người học báo xong 2026-12-04)* | 2 | — |
 | 6 | [ ] Building with the Claude API **(khóa lõi, dài nhất)** | 2–7 | API credits |
 | 7 | [ ] Introduction to Model Context Protocol | 8 | API credits |
 | 8 | [ ] Model Context Protocol: Advanced Topics | 8 | API credits |
@@ -39,7 +39,7 @@ Khóa là "input", lab trong `labs/` là "output" — học xong mỗi khóa ph�
 - [x] CLAUDE.md: project vs user (`~/.claude/CLAUDE.md`), cách viết hiệu quả
 - [ ] Permission modes, `/config`, `/model`, `/clear`, `/compact`, Plan mode
 - [x] Slash commands & **Skills** (`.claude/skills/*/SKILL.md`)
-- [ ] **Subagents** (`.claude/agents/*.md`) — khi nào nên tách agent
+- [x] **Subagents** (`.claude/agents/*.md`) — khi nào nên tách agent (học 2026-12-04, xem [notes/subagents.md](notes/subagents.md))
 - [x] **Hooks** (settings.json) — tự động hoá trước/sau tool call
   - [x] Stop hook chốt test, bật 1 phiên bằng `--settings` (2026-10-22)
 - [x] **Plugins & marketplace** — đóng gói skill dùng ở repo khác

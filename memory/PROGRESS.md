@@ -2,7 +2,7 @@
 
 > File này là trạng thái HIỆN TẠI. Claude đọc nó đầu mỗi phiên. Ghi đè khi cập nhật.
 
-**Cập nhật lần cuối:** 2026-12-03 (máy Mac)
+**Cập nhật lần cuối:** 2026-12-04 (máy Mac)
 
 ## Hồ sơ người học
 - Vai trò: Developer, hướng tới **AI Engineer (ứng dụng)**
@@ -19,12 +19,20 @@
   lab [labs/02-claude-code-in-action/](../labs/02-claude-code-in-action/README.md).
   - Còn nợ (tùy chọn): phần bỏ qua ở M2 (audit CLAUDE.md, auto mode) và M3 (headless/CI/routine/`@claude`);
     phần "tự ghi" M1/M4; chưa biết câu quiz nào sai.
-- **Khóa 3/8: Introduction to agent skills** — chưa bắt đầu (bước kế tiếp).
-- Git: `main` đồng bộ origin (trước phiên này); file mới phiên này chưa commit.
+- **Khóa 3/8 Introduction to agent skills ✅ (2026-12-04, bản cô đọng ~25p)** — [notes/agent-skills.md](notes/agent-skills.md).
+  Kiểm tra nhanh ~2,5/3; bài tập người học báo xong nhưng chưa nêu kết quả.
+- **Khóa 4/8 Introduction to subagents ✅ (2026-12-04, bản cô đọng)** — [notes/subagents.md](notes/subagents.md). Kiểm tra ~2,7/3.
+  → Xong cả 4 khóa Giai đoạn 1 Claude Code.
+- **Khóa 5/8 AI Fluency for Builders ✅ (người học báo xong 2026-12-04)** — bài giảng
+  [labs/05-ai-fluency-for-builders/bai-giang.md](../labs/05-ai-fluency-for-builders/bai-giang.md). Tự kiểm tra Q1–Q4 chỉ ~1/4
+  (Q2 hiểu ngược: lỗi description nằm *thượng nguồn* prompt); chưa ghi điểm Course quiz (cần ≥ 7/8).
+- **Khóa 6/8: Building with the Claude API** (khóa lõi) — bước kế tiếp, **cần API credits + key trước**.
+- Nhịp học mới: người học muốn **mỗi khóa 20–25 phút**, chỉ kiến thức cô đọng + vài câu kiểm tra.
+- Git: file phiên 2026-12-04 chưa commit.
 - `.env` vẫn là key mẫu — cần trước khóa API (khóa 6), chưa gấp.
 
 ## Bước tiếp theo (làm ngay phiên sau)
-1. Commit + push phiên 2026-12-03, rồi bắt đầu **khóa 3: Introduction to agent skills**.
+1. Commit + push phiên 2026-12-04. Rồi nạp API credits + đặt spend limit + dán key vào `.env`, bắt đầu **khóa 6**.
 2. (Tùy chọn) ôn 3 câu mở bên dưới; kiểm chứng `/hoc-tap:kiem-tra-memory` qua Claude (`--plugin-dir` + `Ctrl+O`).
 3. Trước khóa "Building with the Claude API": nạp API credits ở Console + đặt spend limit, dán key vào `.env`.
 
@@ -39,4 +47,5 @@
 - Quy tắc bị quên sau compact → cách sửa: CLAUDE.md / `/compact <trọng tâm>` / hook nếu bắt buộc. Chưa nêu được.
 - Vì sao Stop hook lần 2 cho dừng dù test vẫn đỏ? (`stop_hook_active`) — chưa tự trả lời.
 - Auto mode: classifier chặn hành động nguy hiểm, không kiểm logic code → cần lớp kiểm chứng nào? Chưa tự trả lời.
+- 4D (Delegation/Description/Discernment/Diligence), vòng trong vs ngoài, 5 lăng kính: chưa thuộc (Q1/Q2 khóa 5 sai).
 - Hay nghĩ "chat = chỉ model". Thực ra claude.ai cũng có harness; khác biệt là agent tự lặp trên môi trường của mình.
